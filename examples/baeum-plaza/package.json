@@ -1,0 +1,14 @@
+{
+  "name": "baeum-plaza",
+  "version": "0.2.0",
+  "private": true,
+  "description": "배움광장 - 2D 광장에서 성취기준과 이어지는 학습(연수용 시제품, 가상 데이터)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.4"
+  }
+}

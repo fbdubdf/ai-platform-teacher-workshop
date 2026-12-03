@@ -1,0 +1,14 @@
+SPEC.md와 PLAN.md를 먼저 읽어라. 내 도메인(Cloudflare에 연결됨)으로 배움광장을 고정 주소로 열려고 한다.
+명령은 하나씩 보여 주고, 내가 실행한 결과를 보고 다음으로 가라.
+
+[할 것]
+1. cloudflared tunnel login → tunnel create baeum → 설정 파일 cloudflare/config.yml
+   (내 주소 → http://localhost:3000, 마지막 줄 http_status:404).
+2. tunnel route dns, tunnel run. 명령마다 --config 를 붙여 다른 터널 설정을 집지 않게 한다.
+3. 공개 전 점검: 교사 비밀번호, 검색 제외(robots.txt Disallow, X-Robots-Tag noindex),
+   로그인 속도 제한, 요청 크기 제한, 보안 머리말.
+4. 내리는 방법(서비스 끄기, 터널 삭제, DNS 레코드 지우기)을 teardown.sh로.
+
+[하지 말 것]
+- 내 다른 터널·DNS 레코드를 바꾸지 않는다.
+- 실제 학생 정보는 학교 확인 전에는 넣지 않는다.

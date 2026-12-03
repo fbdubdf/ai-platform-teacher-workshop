@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>배움광장</title><link rel="stylesheet" href="/app.css"></head>
+<body>
+<div class="band">연수용 시제품 · 가상 데이터</div>
+<div id="stage">
+  <canvas id="cv" aria-label="배움광장 2D 지도. 방향키나 WASD로 걷고, 물건 가까이에서 F를 누르면 창이 열립니다. 위쪽 장소 목록으로도 열 수 있습니다."></canvas>
+  <div id="hud">
+    <div class="hud-left"><b class="logo">배움광장</b><span id="who" class="who"></span><span id="chips"></span></div>
+    <div class="hud-right">
+      <button id="btn-places" class="hbtn" type="button">장소 목록</button>
+      <button id="btn-avatar" class="hbtn" type="button">내 아바타</button>
+      <button id="btn-logout" class="hbtn hidden" type="button">로그아웃</button>
+    </div>
+  </div>
+  <div id="liveband" class="liveband hidden" role="status"></div>
+  <div id="hint" class="hint hidden" role="status"></div>
+  <div id="joy" class="joy" aria-hidden="true"><div id="knob" class="knob"></div></div>
+  <button id="act" class="actbtn hidden" type="button">F 열기</button>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <div id="overlay" class="overlay hidden">
+    <section class="pbox" role="dialog" aria-modal="true" aria-labelledby="ptitle" tabindex="-1">
+      <header class="phead"><h2 id="ptitle"></h2><button id="pclose" class="pclose" type="button">닫기 <kbd>Esc</kbd></button></header>
+      <div id="pbody" class="pbody"></div>
+    </section>
+  </div>
+</div>
+<script src="/socket.io/socket.io.min.js"></script>
+<script src="/common.js"></script>
+<script src="/plaza.js"></script>
+<script src="/check.js"></script>
+<script src="/net.js"></script>
+<script src="/panels/avatar.js"></script>
+<script src="/panels/login.js"></script>
+<script src="/panels/standards.js"></script>
+<script src="/panels/quiz.js"></script>
+<script src="/panels/review.js"></script>
+<script src="/panels/dashboard.js"></script>
+<script src="/panels/recommend.js"></script>
+<script src="/panels/activity.js"></script>
+<script src="/panels/records.js"></script>
+<script src="/panels/privacy.js"></script>
+</body></html>

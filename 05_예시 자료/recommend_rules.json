@@ -1,0 +1,101 @@
+{
+  "about": "연수용 예시 규칙입니다. 학교와 교과에 맞게 숫자와 문구를 바꾸어 쓰세요. 추정 단계는 참고용입니다.",
+  "levelRule": {
+    "recentN": 10,
+    "minAttempts": 3,
+    "cuts": [
+      {
+        "level": "A",
+        "min": 90
+      },
+      {
+        "level": "B",
+        "min": 80
+      },
+      {
+        "level": "C",
+        "min": 70
+      },
+      {
+        "level": "D",
+        "min": 60
+      },
+      {
+        "level": "E",
+        "min": 40
+      }
+    ],
+    "below": "도움 필요",
+    "tooFew": "자료 부족",
+    "label": "추정(참고용)"
+  },
+  "class": [
+    {
+      "when": "E와 도움 필요를 합한 비율이 40% 이상",
+      "test": {
+        "levels": [
+          "E",
+          "도움 필요"
+        ],
+        "minRatio": 0.4
+      },
+      "tier": "기초",
+      "reason": "반의 {ratio}%가 E 또는 도움 필요 → 개념을 자기 말로 설명하는 질문부터"
+    },
+    {
+      "when": "A와 B를 합한 비율이 60% 이상",
+      "test": {
+        "levels": [
+          "A",
+          "B"
+        ],
+        "minRatio": 0.6
+      },
+      "tier": "심화",
+      "reason": "반의 {ratio}%가 A 또는 B → 새로운 상황에 적용하는 심화 질문"
+    },
+    {
+      "when": "그 밖",
+      "test": null,
+      "tier": "적용",
+      "reason": "단계가 고르게 퍼져 있음 → 익숙한 상황에 적용하는 질문"
+    }
+  ],
+  "student": [
+    {
+      "levels": [
+        "도움 필요",
+        "E"
+      ],
+      "tier": "기초",
+      "questionDifficulty": "기초",
+      "reason": "기초 개념을 다시 다지기"
+    },
+    {
+      "levels": [
+        "D",
+        "C"
+      ],
+      "tier": "적용",
+      "questionDifficulty": "보통",
+      "reason": "익숙한 문제에 적용해 보기"
+    },
+    {
+      "levels": [
+        "B",
+        "A"
+      ],
+      "tier": "심화",
+      "questionDifficulty": "심화",
+      "reason": "새로운 상황으로 넓히기"
+    },
+    {
+      "levels": [
+        "자료 부족"
+      ],
+      "tier": "기초",
+      "questionDifficulty": "기초",
+      "reason": "풀이가 3번 미만이라 기초 문항부터 3개"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "S01",
+    "class": "1반",
+    "number": 1,
+    "name": "가람",
+    "pin": "1001",
+    "fake": true
+  },
+  {
+    "id": "S02",
+    "class": "1반",
+    "number": 2,
+    "name": "나래",
+    "pin": "1002",
+    "fake": true
+  },
+  {
+    "id": "S03",
+    "class": "1반",
+    "number": 3,
+    "name": "다온",
+    "pin": "1003",
+    "fake": true
+  },
+  {
+    "id": "S04",
+    "class": "1반",
+    "number": 4,
+    "name": "라희",
+    "pin": "1004",
+    "fake": true
+  },
+  {
+    "id": "S05",
+    "class": "1반",
+    "number": 5,
+    "name": "마루",
+    "pin": "1005",
+    "fake": true
+  },
+  {
+    "id": "S06",
+    "class": "1반",
+    "number": 6,
+    "name": "바다",
+    "pin": "1006",
+    "fake": true
+  },
+  {
+    "id": "S07",
+    "class": "1반",
+    "number": 7,
+    "name": "새봄",
+    "pin": "1007",
+    "fake": true
+  },
+  {
+    "id": "S08",
+    "class": "1반",
+    "number": 8,
+    "name": "아라",
+    "pin": "1008",
+    "fake": true
+  },
+  {
+    "id": "S09",
+    "class": "1반",
+    "number": 9,
+    "name": "자람",
+    "pin": "1009",
+    "fake": true
+  },
+  {
+    "id": "S10",
+    "class": "1반",
+    "number": 10,
+    "name": "차미",
+    "pin": "1010",
+    "fake": true
+  },
+  {
+    "id": "S11",
+    "class": "1반",
+    "number": 11,
+    "name": "하늘",
+    "pin": "1011",
+    "fake": true
+  },
+  {
+    "id": "S12",
+    "class": "1반",
+    "number": 12,
+    "name": "한결",
+    "pin": "1012",
+    "fake": true
+  },
+  {
+    "id": "S13",
+    "class": "1반",
+    "number": 13,
+    "name": "가온",
+    "pin": "1013",
+    "fake": true
+  },
+  {
+    "id": "S14",
+    "class": "1반",
+    "number": 14,
+    "name": "누리",
+    "pin": "1014",
+    "fake": true
+  },
+  {
+    "id": "S15",
+    "class": "1반",
+    "number": 15,
+    "name": "다솜",
+    "pin": "1015",
+    "fake": true
+  },
+  {
+    "id": "S16",
+    "class": "1반",
+    "number": 16,
+    "name": "단비",
+    "pin": "1016",
+    "fake": true
+  },
+  {
+    "id": "S17",
+    "class": "1반",
+    "number": 17,
+    "name": "미리내",
+    "pin": "1017",
+    "fake": true
+  },
+  {
+    "id": "S18",
+    "class": "1반",
+    "number": 18,
+    "name": "보람",
+    "pin": "1018",
+    "fake": true
+  },
+  {
+    "id": "S19",
+    "class": "1반",
+    "number": 19,
+    "name": "빛나",
+    "pin": "1019",
+    "fake": true
+  },
+  {
+    "id": "S20",
+    "class": "1반",
+    "number": 20,
+    "name": "소담",
+    "pin": "1020",
+    "fake": true
+  },
+  {
+    "id": "S21",
+    "class": "1반",
+    "number": 21,
+    "name": "슬기",
+    "pin": "1021",
+    "fake": true
+  },
+  {
+    "id": "S22",
+    "class": "1반",
+    "number": 22,
+    "name": "시온",
+    "pin": "1022",
+    "fake": true
+  },
+  {
+    "id": "S23",
+    "class": "1반",
+    "number": 23,
+    "name": "아름",
+    "pin": "1023",
+    "fake": true
+  },
+  {
+    "id": "S24",
+    "class": "1반",
+    "number": 24,
+    "name": "예솔",
+    "pin": "1024",
+    "fake": true
+  },
+  {
+    "id": "S25",
+    "class": "1반",
+    "number": 25,
+    "name": "온유",
+    "pin": "1025",
+    "fake": true
+  },
+  {
+    "id": "S26",
+    "class": "1반",
+    "number": 26,
+    "name": "윤슬",
+    "pin": "1026",
+    "fake": true
+  },
+  {
+    "id": "S27",
+    "class": "1반",
+    "number": 27,
+    "name": "은솔",
+    "pin": "1027",
+    "fake": true
+  },
+  {
+    "id": "S28",
+    "class": "1반",
+    "number": 28,
+    "name": "이든",
+    "pin": "1028",
+    "fake": true
+  },
+  {
+    "id": "S29",
+    "class": "1반",
+    "number": 29,
+    "name": "초롱",
+    "pin": "1029",
+    "fake": true
+  },
+  {
+    "id": "S30",
+    "class": "1반",
+    "number": 30,
+    "name": "해솔",
+    "pin": "1030",
+    "fake": true
+  }
+]
